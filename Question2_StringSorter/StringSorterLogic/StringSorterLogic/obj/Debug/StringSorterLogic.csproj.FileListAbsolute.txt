@@ -1,0 +1,10 @@
+D:\C#\StringSorterLogic\StringSorterLogic\bin\Debug\StringSorterLogic.exe.config
+D:\C#\StringSorterLogic\StringSorterLogic\bin\Debug\StringSorterLogic.exe
+D:\C#\StringSorterLogic\StringSorterLogic\bin\Debug\StringSorterLogic.pdb
+D:\C#\StringSorterLogic\StringSorterLogic\obj\Debug\StringSorterLogic.csproj.AssemblyReference.cache
+D:\C#\StringSorterLogic\StringSorterLogic\obj\Debug\StringSorterLogic.Properties.Resources.resources
+D:\C#\StringSorterLogic\StringSorterLogic\obj\Debug\StringSorterLogic.csproj.GenerateResource.cache
+D:\C#\StringSorterLogic\StringSorterLogic\obj\Debug\StringSorterLogic.csproj.CoreCompileInputs.cache
+D:\C#\StringSorterLogic\StringSorterLogic\obj\Debug\StringSorterLogic.exe
+D:\C#\StringSorterLogic\StringSorterLogic\obj\Debug\StringSorterLogic.pdb
+D:\C#\StringSorterLogic\StringSorterLogic\obj\Debug\StringSorterLogic.Form1.resources

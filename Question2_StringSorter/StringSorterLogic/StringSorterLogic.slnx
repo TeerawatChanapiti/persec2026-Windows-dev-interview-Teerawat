@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="StringSorterLogic/StringSorterLogic.csproj" />
+  <Project Path="StringSorterTests.cs/StringSorterTests.cs.csproj" />
+</Solution>

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="NumberSorter/NumberSorter.csproj" />
+  <Project Path="NumberSorterTests.cs/NumberSorterTests.cs.csproj" />
+</Solution>

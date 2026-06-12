@@ -1,0 +1,10 @@
+D:\C#\BracketValidator\BracketValidator\bin\Debug\BracketValidator.exe.config
+D:\C#\BracketValidator\BracketValidator\bin\Debug\BracketValidator.exe
+D:\C#\BracketValidator\BracketValidator\bin\Debug\BracketValidator.pdb
+D:\C#\BracketValidator\BracketValidator\obj\Debug\BracketValidator.csproj.AssemblyReference.cache
+D:\C#\BracketValidator\BracketValidator\obj\Debug\BracketValidator.Properties.Resources.resources
+D:\C#\BracketValidator\BracketValidator\obj\Debug\BracketValidator.csproj.GenerateResource.cache
+D:\C#\BracketValidator\BracketValidator\obj\Debug\BracketValidator.csproj.CoreCompileInputs.cache
+D:\C#\BracketValidator\BracketValidator\obj\Debug\BracketValidator.exe
+D:\C#\BracketValidator\BracketValidator\obj\Debug\BracketValidator.pdb
+D:\C#\BracketValidator\BracketValidator\obj\Debug\BracketValidator.Form1.resources

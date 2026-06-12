@@ -1,0 +1,10 @@
+D:\C#\NumberSorter\NumberSorter\bin\Debug\NumberSorter.exe.config
+D:\C#\NumberSorter\NumberSorter\bin\Debug\NumberSorter.exe
+D:\C#\NumberSorter\NumberSorter\bin\Debug\NumberSorter.pdb
+D:\C#\NumberSorter\NumberSorter\obj\Debug\NumberSorter.csproj.AssemblyReference.cache
+D:\C#\NumberSorter\NumberSorter\obj\Debug\NumberSorter.Form1.resources
+D:\C#\NumberSorter\NumberSorter\obj\Debug\NumberSorter.Properties.Resources.resources
+D:\C#\NumberSorter\NumberSorter\obj\Debug\NumberSorter.csproj.GenerateResource.cache
+D:\C#\NumberSorter\NumberSorter\obj\Debug\NumberSorter.csproj.CoreCompileInputs.cache
+D:\C#\NumberSorter\NumberSorter\obj\Debug\NumberSorter.exe
+D:\C#\NumberSorter\NumberSorter\obj\Debug\NumberSorter.pdb
